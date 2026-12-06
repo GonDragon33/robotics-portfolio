@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Training outputs and large files (models and datasets live on Hugging Face)
+outputs/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+
+# Secrets
+.env
+*token*
+
+# OS
+.DS_Store
+Thumbs.db
